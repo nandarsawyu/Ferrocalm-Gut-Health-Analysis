@@ -49,8 +49,6 @@ The notebook also shows two ways a model can look better than it is:
 - *Being given the answer:* a model predicted IBS type with 98% accuracy, but only because IBS type is defined by two of its inputs. Without them, accuracy fell to 51%.
 - *Data leakage:* treating each fortnight as a new person raised AUC from 0.52 to 0.82, because the same people were in both training and test data.
 
-![Model performance with the right and wrong way of splitting the data](images/leakage.png)
-
 ## What is in this repository
 
 | Path | Contents |
