@@ -28,10 +28,6 @@ All six changes were statistically significant (Wilcoxon signed-rank test with H
 
 *These results do not show that Ferrocalm caused the change.* There was no control group, so placebo effect, natural ups and downs, or regression to the mean could explain some or all of it.
 
-![Average score for each symptom at week 0 and week 8](images/before_after.png)
-
-![Symptom trends for each IBS type](images/trends_by_ibs_type.png)
-
 ## Predictive modelling
 
 *Question:* can answers given at week 0 predict whose total symptom score will fall by at least 30%?
