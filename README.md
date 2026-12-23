@@ -53,11 +53,10 @@ The notebook also shows two ways a model can look better than it is:
 
 | Path | Contents |
 |---|---|
-| [notebooks/01_analysis.ipynb](notebooks/01_analysis.ipynb) | Cleaning, exploration, statistical tests, IBS type comparison, dropout check |
-| [notebooks/02_modelling.ipynb](notebooks/02_modelling.ipynb) | Model comparison, importance, calibration, learning curve, leakage test |
-| [power-bi/](power-bi) | Four-page Power BI dashboard, saved as a Power BI Project |
-| [data/demo_data.csv](data/demo_data.csv) | Made-up survey of 200 people with the same columns as the real one |
-| [images/](images) | Charts used in this README |
+| (Ferrocalm_Analysis.ipynb) | Cleaning, exploration, statistical tests, IBS type comparison, dropout check |
+| Ferrocalm_Modelling.ipynb) | Model comparison, importance, calibration, learning curve, leakage test |
+| (Ferrocalm_PowerBI) | Four-page Power BI dashboard, saved as a Power BI Project |
+| (images) | Charts used in this README |
 
 ## How to run it
 
